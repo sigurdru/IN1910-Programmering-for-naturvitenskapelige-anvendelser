@@ -1,8 +1,5 @@
-# H23_project3_sigurdru
-Fourth project in IN1910 (sigurdru@mail.uio.no). I have completed all exercises, and they run as expected.
-- Repo url : https://github.uio.no/IN1910/H23_project3_sigurdru
-
-Installing the labyrinth package did not work for me...
+# H23_project3_sigurd
+Fourth project in IN1910 
 
 ## How to run the code
 ```

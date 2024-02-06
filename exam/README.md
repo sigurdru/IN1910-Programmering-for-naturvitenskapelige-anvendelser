@@ -1,2 +1,2 @@
-# H23_exam_sigurdru
-Exam repo for sigurdru
+# H23_exam_sigurd
+Exam repo for Sigurd Rustad
